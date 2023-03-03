@@ -23,5 +23,6 @@ TEAMMATES is a Web application that runs on Google App Engine (GAE). For the web
 [teammates architecture design](https://teammates.github.io/teammates/design.html)
 
 ## Is the project in a development phase or a maintenance/evolution phase?
-
+Project is already deployed and active (new realeases). It accepts new Pull-Request and Issues resolutions. So it is in **evolution phase**.
 ## Are there many issues to fix?
+Currently there is **83** open issues, so yes, there are many issues. There are also **7** marked as _good first issue_. 
