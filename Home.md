@@ -2,11 +2,15 @@
 
 ## Description
 
-TEAMMATES is a free online tool for managing peer evaluations and other feedback paths of your students. It is provided as a cloud-based service for educators/students and is currently used by hundreds of universities across the world.
-
+TEAMMATES is a free an open-source online tool for managing peer evaluations and other feedback paths of your students or organization members. <br>
+It is provided as a cloud-based service for educators/students and is currently used by hundreds of universities across the world. <br> <br>
+TEAMMATES is suitable for an anonymous evaluation of teams members, feedback between teams, from teachers to students and also between students of a course. <br>
+It also provide a system to publish the response collected, with many report formats and statistics. <br>
 [Teammates product website](https://teammatesv4.appspot.com/web/front/home)
 
 ## How alive is the project?
+The project started in the beginning of 2012, with most of the develompent activity between 2015 and 2016, remaining to date in a maintenance phase.
+TEAMMATES counts a total of 70 active pull request in the last month, meaning that the community is focused on the project enhancement, including 81 open issues and 1.7 forks. <br>
 
 ## How important is it?
 
