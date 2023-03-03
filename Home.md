@@ -20,6 +20,8 @@ teammates is mainly suitable for project teams and university courses.
 
 TEAMMATES is a Web application that runs on Google App Engine (GAE). For the web UI teammates uses Angular to build a HTML page, CSS for styling and JavaScript for client-side interactions. The backend logic is written in Java (POJO) and uses Google Cloud Datastore for persisting data.
 
+[teammates architecture design](https://teammates.github.io/teammates/design.html)
+
 ## Is the project in a development phase or a maintenance/evolution phase?
 
 ## Are there many issues to fix?
